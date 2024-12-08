@@ -29,4 +29,4 @@ The **Bubbles And Blossoms Client App** is built with the following technologies
 
 To get a closer look into this project: [How it looks](./How-it-looks) 
 
-For contact details for the authour, check here: [Contact Info](#).
+For contact details for the authour, check here: [Contact Info](./Contact-info).

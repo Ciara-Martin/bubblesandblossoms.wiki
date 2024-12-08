@@ -25,8 +25,8 @@ The **Bubbles And Blossoms Client App** is built with the following technologies
 - **`IntelliJ`**: The software used for building the app.
 - **`Gradle`**: A build automation tool for project setup.
 
-## Getting Started
+## Links
 
-To get a closer look into this project, follow check out an example here: [How it looks](#) 
+To get a closer look into this project: [How it looks](./How-it-looks) 
 
 For contact details for the authour, check here: [Contact Info](#).
